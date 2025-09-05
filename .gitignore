@@ -1,0 +1,17 @@
+# ROS2
+build/
+install/
+log/
+*.pyc
+__pycache__/
+*.swp
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Python
+*.egg-info/
+*.pytest_cache/
